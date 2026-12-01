@@ -133,7 +133,7 @@ def student_from_dict(d: dict) -> dict:
 ```
 ### Пример работы models.py:
 
-![Пример работы models.py](images/lab08/img01.png)
+![Пример работы models.py](../../images/lab08/img01.png)
 
 ---
 
@@ -195,6 +195,6 @@ def students_from_json(path: str | Path) -> list[dict]:
 
 ### Пример работы serialize.py:
 
-![Пример работы serialize.py](images/lab08/img02.png)
+![Пример работы serialize.py](../../images/lab08/img02.png)
 
 ---
